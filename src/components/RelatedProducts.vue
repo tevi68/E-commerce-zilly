@@ -141,19 +141,19 @@ import { ref, computed, onMounted, onUnmounted } from 'vue'
 import { useRouter } from 'vue-router'
 
 interface Product {
-  id: number;
-  title: string;
-  image: string;
-  images?: string[];
-  category: string;
-  tags: string[];
-  price: string;
-  oldPrice?: string | null;
-  discount?: number | null;
-  rating: string;
-  isFavorite: boolean;
-  outOfStock: boolean;
-  options?: any[];
+    id: number
+    title: string
+    image: string
+    images?: string[]
+    category: string
+    tags?: string[] 
+    price: string
+    oldPrice?: string | null
+    discount?: number | null
+    rating: string
+    isFavorite: boolean
+    outOfStock: boolean
+    options?: any[]
 }
 
 const props = defineProps({

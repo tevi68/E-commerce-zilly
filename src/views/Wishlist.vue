@@ -22,6 +22,7 @@
         <tbody>
             <tr v-for="(product, index) in wishlistProducts" :key="product.id" class="hover:bg-gray-50">
                 <td class="p-4 flex items-center">
+                    <span>{{ index + 1 }}</span>
                     <Image :src="product.image" alt="thumb" class="w-16 h-16 object-contain mr-4 bg-gray-200 rounded" preview />
                     <router-link :to="`/product/${product.id}`" class="font-medium text-gray-800 hover:text-green-600">{{ product.title }}</router-link>
                 </td>

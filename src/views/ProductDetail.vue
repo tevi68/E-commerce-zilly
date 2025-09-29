@@ -119,8 +119,8 @@
                 <span class="text-gray-500">{{ product.category }}</span>
             </div>
             <div class="flex items-center gap-1">
-                <span class="font-semibold text-gray-700">Tags:</span>
-                <span class="text-gray-500">{{ product.tags.join(', ') }}</span>
+              <span class="font-semibold text-gray-700">Tags:</span>
+              <span class="text-gray-500">{{ product?.tags?.join(', ') }}</span>
             </div>
             <div class="flex items-center gap-1">
                 <span class="font-semibold text-gray-700">MFG:</span>
